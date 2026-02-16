@@ -6,6 +6,8 @@ public class Sample {
 		
 		System.out.println("Git account is created");
 		System.out.println("Git account");
+		
+		int a =10;
 	}
 
 }
